@@ -1,0 +1,72 @@
+{
+  "book_id": "romantic-english-maximalist-memory-identity",
+  "title": "The Crystalline Silence of Revelation",
+  "tagline": "An art critic must confront the architect of her past, whose immersive installation threatens to dissolve the boundary between memory and identity.",
+  "target_words": 69241,
+  "actual_words": 69241,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Fallibility of Memory",
+    "The Artifice of Identity",
+    "The Haunting of the Past",
+    "The Anatomy of Nostalgia"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "Of a Forgotten Hound and Grave",
+      "words": 6294
+    },
+    {
+      "ch": 2,
+      "title": "The Latent Fire of a Blue Notebook",
+      "words": 6294
+    },
+    {
+      "ch": 3,
+      "title": "An Autopsy of Engineered Nostalgia",
+      "words": 6294
+    },
+    {
+      "ch": 4,
+      "title": "The Compass and the Academic Rain",
+      "words": 6294
+    },
+    {
+      "ch": 5,
+      "title": "A Surgical Drip Upon the Bridge",
+      "words": 6294
+    },
+    {
+      "ch": 6,
+      "title": "In the Lee of Sooty Resignation",
+      "words": 6294
+    },
+    {
+      "ch": 7,
+      "title": "The Crystalline Silence of Revelation",
+      "words": 6294
+    },
+    {
+      "ch": 8,
+      "title": "East-South-East, Towards the Rot",
+      "words": 6294
+    },
+    {
+      "ch": 9,
+      "title": "The Convalescent Air of Severance",
+      "words": 6294
+    },
+    {
+      "ch": 10,
+      "title": "The City's New, Low-Grade Fever",
+      "words": 6294
+    },
+    {
+      "ch": 11,
+      "title": "A Spasm in the World's Skin",
+      "words": 6294
+    }
+  ]
+}
